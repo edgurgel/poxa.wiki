@@ -1,1 +1,5 @@
-Welcome to the poxa wiki!
+### Welcome to the poxa wiki!
+
+# Index:
+
+[Setting up last Poxa commit in Amazon EC2 running Amazon Linux AMI](https://github.com/edgurgel/poxa/wiki/Setting-up-last-Poxa-commit-in-Amazon-EC2-running-Amazon-Linux-AMI)
