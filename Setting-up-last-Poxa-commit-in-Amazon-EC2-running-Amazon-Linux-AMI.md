@@ -99,6 +99,8 @@ _Which versions of Erlang and Elixir do I need?_ ⇒ check elixir_buildpack.conf
 > cd poxa  
 > mix deps.get  
 > mix compile  
+> mix compile.protocols
+
 
 Now we create a file with our config for Poxa:
 
@@ -114,4 +116,4 @@ Now we create a file with our config for Poxa:
 
 Run Poxa:
 
-> mix run --config my_config.exs --no-halt
+> elixir -pa _build/dev/consolidated -S mix run --config my_config.exs --no-halt
