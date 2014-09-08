@@ -29,7 +29,7 @@ With instance store volume, changes done on your EC2 instance are lost when your
 
 ### So, which AMI do I recommend to start with?
 
-HVM EBS-Backed 64-bit
+Amazon Linux AMI HVM EBS-Backed 64-bit (http://aws.amazon.com/amazon-linux-ami/)  
 
 
 ### General Purpose (SSD) vs Provisioned IOPS (SSD) vs Magnetic
