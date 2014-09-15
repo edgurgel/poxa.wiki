@@ -86,9 +86,23 @@ _Which versions of Erlang and Elixir do I need?_ ⇒ check elixir_buildpack.conf
 > wget https://github.com/elixir-lang/elixir/archive/v0.15.1.tar.gz  
 > tar zxvf v0.15.1.tar.gz  
 > cd elixir-0.15.1  
-> make  
-> export PATH="$PATH:/home/ec2-user/elixir-0.15.1/bin"  
+> make 
+> cd ~
+> export PATH="$PATH:/home/ec2-user/elixir-0.15.1/bin"
+> nano .bash_profile 
 
+`# .bash_profile`  
+
+`# Get the aliases and functions`  
+`if [ -f ~/.bashrc ]; then`  
+        `. ~/.bashrc`  
+`fi`  
+
+`# User specific environment and startup programs`  
+
+`PATH=$PATH:$HOME/bin`  
+`export PATH="$PATH:/home/ec2-user/elixir-0.15.1/bin"`  
+`export PATH`  
 
 #Getting and compiling Poxa  
 
@@ -112,7 +126,7 @@ Now we create a file with our config for Poxa:
   `port: 8080,`  
   `app_key: "123456789",`  
   `app_secret: "987654321",`  
-  `app_id: "theid"`
+  `app_id: "yourappid"`
 
 Run Poxa:
 
