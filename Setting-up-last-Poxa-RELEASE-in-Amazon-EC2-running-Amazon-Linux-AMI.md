@@ -71,7 +71,7 @@ We go to Session, choose a name (maybe Poxa EC2?) for our session in "Saved sess
 
 First go to https://github.com/edgurgel/poxa/releases to check what is the last release avaliable
 
-_Which version of Erlang do I need?_ ⇒ check elixir_buildpack.config from poxa release repository. In this case we look for the requiriments of the poxa-0.3.0 release: https://github.com/edgurgel/poxa/blob/v0.3.0/elixir_buildpack.config
+_Which version of Erlang do I need?_ ⇒ if its not specified in the name of the release you can check elixir_buildpack.config from poxa release repository. In this case we look for the requiriments of the poxa-0.3.0 release: https://github.com/edgurgel/poxa/blob/v0.3.0/elixir_buildpack.config
 
 erlang required version is 17.0
 
@@ -92,9 +92,29 @@ In the green icon of the last release (https://github.com/edgurgel/poxa/releases
 
 Now we can run poxa just doing:
 
-> cd ~ 
-> ./poxa-0.3.0/bin/poxa console
+> cd ~  
+> ./poxa-0.3.0/bin/poxa console  
 
 But we haven't config it for our Pusher credentials and settings, we should do this first!
 
-cd 
+> cd ~  
+> nano poxa-0.3.1/releases/0.3.1/poxa.conf  
+
+`# HTTP port`  
+`poxa.port = 8080`  
+
+`# Pusher app key`  
+`poxa.app_key = "app_key"`  
+
+`# Pusher secret`  
+`poxa.app_secret = "secret"`  
+
+`# Pusher app id`  
+`poxa.app_id = "app_id"`  
+
+Now you can run poxa:
+
+> ./poxa-0.3.1/bin/poxa (to get a list of commands)
+> ./poxa-0.3.1/bin/poxa start (to run it as daemon)
+
+
