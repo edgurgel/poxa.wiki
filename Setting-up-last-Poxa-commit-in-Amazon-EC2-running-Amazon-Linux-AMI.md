@@ -86,10 +86,10 @@ _Which versions of Erlang and Elixir do I need?_ ⇒ check elixir_buildpack.conf
 > wget https://github.com/elixir-lang/elixir/archive/v0.15.1.tar.gz  
 > tar zxvf v0.15.1.tar.gz  
 > cd elixir-0.15.1  
-> make 
-> cd ~
-> export PATH="$PATH:/home/ec2-user/elixir-0.15.1/bin"
-> nano .bash_profile 
+> make  
+> cd ~  
+> export PATH="$PATH:/home/ec2-user/elixir-0.15.1/bin"  
+> nano .bash_profile  
 
 `# .bash_profile`  
 
